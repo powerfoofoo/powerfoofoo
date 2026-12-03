@@ -1,4 +1,4 @@
-# Hi, I'm Yun Han 👋
+# Hi, I'm Yun Han 
 
 **Data Science Graduate | Data Analytics · Machine Learning · Data Engineering**
 
