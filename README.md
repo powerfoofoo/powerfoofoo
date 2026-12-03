@@ -23,7 +23,7 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 
 ## Selected academic projects
 
-**Featured project:** [Stroke Prediction and Classification Pipeline](https://github.com/powerfoofoo/stroke-prediction-classification-pipeline) — Final-year research on XGBoost clinical stroke label prediction and ResNet CT subtype classification. Reconstructed filtered-reference XGBoost OOF ROC AUC: **0.889592**. Historical CT performance is documented separately and remains unverified.
+**Featured project:** [Stroke Prediction and Classification Pipeline](https://github.com/powerfoofoo/stroke-prediction-classification-pipeline) — Undergraduate Final Year Project at Xiamen University Malaysia (FYP grade point: **3.70**, author-reported), researching XGBoost clinical stroke label prediction and ResNet CT subtype classification. Reconstructed filtered-reference XGBoost OOF ROC AUC: **0.889592**. Historical CT performance is documented separately and remains unverified.
 
 Other academic project repositories are being prepared.
 
