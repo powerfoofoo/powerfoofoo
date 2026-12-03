@@ -31,7 +31,7 @@ Other academic project repositories are being prepared.
 | --- | --- |
 | SpaceX landing prediction | Classification, clustering, PCA and model evaluation |
 | Global CO₂ emissions analysis | Exploratory analysis, hypothesis testing and ARIMA forecasting |
-| Hotel demand prediction | Random forest and gradient boosting |
+| [Hotel Booking Cancellation Prediction](https://github.com/powerfoofoo/hotel-booking-cancellation) | Random forest and gradient boosting |
 | Bayesian statistical analysis | Bayesian regression and posterior inference |
 
 ## Beyond the code
