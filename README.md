@@ -23,7 +23,9 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 
 ## Selected academic projects
 
-Project repositories and reproducible documentation are being prepared.
+**Featured project:** [Stroke Prediction and Classification Pipeline](https://github.com/powerfoofoo/stroke-prediction-classification-pipeline) — Final-year research on XGBoost clinical stroke label prediction and ResNet CT subtype classification. Reconstructed filtered-reference XGBoost OOF ROC AUC: **0.889592**. Historical CT performance is documented separately and remains unverified.
+
+Other academic project repositories are being prepared.
 
 | Project | Methods |
 | --- | --- |
@@ -34,7 +36,7 @@ Project repositories and reproducible documentation are being prepared.
 
 ## Beyond the code
 
-- Solutions engineering internship experience at IME Solutions.
+- Software Engineer internship at IME Solutions.
 - Former Student Council President at Xiamen University Malaysia, leading a 40-member team.
 - Interested in graduate and entry-level opportunities in data analytics, data science and data engineering.
 
