@@ -9,6 +9,7 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 ## Technical toolkit
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -19,7 +20,7 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 | Data analytics | Exploratory analysis, visualisation and statistical inference |
 | Machine learning | Classification, regression, clustering and model evaluation |
 | Statistics | Bayesian inference, hypothesis testing and time-series forecasting |
-| Data engineering | PySpark, data transformation and learning end-to-end ETL workflows |
+| Data engineering | SQL, relational database design, PySpark, data transformation and learning end-to-end ETL workflows |
 
 ## Selected academic projects
 
@@ -29,6 +30,7 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 | --- | --- |
 | [Falcon 9 Landing Prediction and Launch Clustering](https://github.com/powerfoofoo/spacex-landing-prediction-clustering) | Predicted landing outcomes on later launches and explored launch configurations with K-Means and PCA |
 | [P2PNet Crowd Counting](https://github.com/powerfoofoo/p2pnet-crowd-counting) | Group study comparing three crowd-counting models, with source code, results, and a Streamlit demo |
+| [Library Management SQL Database](https://github.com/powerfoofoo/library-management-sql-database) | MySQL schema design, joins, CTEs, window functions and role-based access control (portfolio reconstruction) |
 | Global CO₂ emissions analysis | Exploratory analysis, hypothesis testing and ARIMA forecasting |
 | [Hotel Booking Cancellation Prediction](https://github.com/powerfoofoo/hotel-booking-cancellation) | Random forest and gradient boosting |
 | Bayesian statistical analysis | Bayesian regression and posterior inference |
