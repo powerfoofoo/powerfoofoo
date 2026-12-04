@@ -2,6 +2,13 @@
 
 I’m a Data Science graduate from Xiamen University Malaysia, based in Malaysia. I’m interested in graduate and entry-level roles in data analytics, data science, and data engineering.
 
+## Technical toolkit
+
+- **Data analysis and statistics** · Python, R, exploratory analysis, statistical inference, and forecasting
+- **Machine learning** · scikit-learn, Keras, classification, regression, clustering, and model evaluation
+- **Data engineering** · SQL, MySQL, relational modelling, and data transformation with PySpark
+- **Other tools** · C++, OpenGL, and LaTeX
+
 ## Featured project
 
 ### [Stroke Prediction and Classification Pipeline](https://github.com/powerfoofoo/stroke-prediction-classification-pipeline)
@@ -20,13 +27,6 @@ My final-year project explored two approaches to stroke modelling. I used XGBoos
 | [C++ OpenGL Computer Graphics](https://github.com/powerfoofoo/cpp-opengl-computer-graphics) | Built three graphics programs featuring animation, procedural modelling, lighting, textures, and camera controls. |
 
 Additional coursework includes Bayesian regression and ARIMA forecasting for global CO₂ emissions.
-
-## Technical toolkit
-
-- **Data analysis and statistics** · Python, R, exploratory analysis, statistical inference, and forecasting
-- **Machine learning** · scikit-learn, Keras, classification, regression, clustering, and model evaluation
-- **Data engineering** · SQL, MySQL, relational modelling, and data transformation with PySpark
-- **Other tools** · C++, OpenGL, and LaTeX
 
 ## Experience
 
