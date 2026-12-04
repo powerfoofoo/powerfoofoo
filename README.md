@@ -14,6 +14,8 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 
 | Area | Focus |
 | --- | --- |
@@ -31,6 +33,7 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 | [Falcon 9 Landing Prediction and Launch Clustering](https://github.com/powerfoofoo/spacex-landing-prediction-clustering) | Predicted landing outcomes on later launches and explored launch configurations with K-Means and PCA |
 | [P2PNet Crowd Counting](https://github.com/powerfoofoo/p2pnet-crowd-counting) | Group study comparing three crowd-counting models, with source code, results, and a Streamlit demo |
 | [Library Management SQL Database](https://github.com/powerfoofoo/library-management-sql-database) | MySQL schema design, joins, CTEs, window functions and role-based access control (portfolio reconstruction) |
+| [C++ OpenGL Computer Graphics](https://github.com/powerfoofoo/cpp-opengl-computer-graphics) | Three graphics programs covering procedural modelling, animation, lighting, textures and camera controls |
 | Global CO₂ emissions analysis | Exploratory analysis, hypothesis testing and ARIMA forecasting |
 | [Hotel Booking Cancellation Prediction](https://github.com/powerfoofoo/hotel-booking-cancellation) | Random forest and gradient boosting |
 | Bayesian statistical analysis | Bayesian regression and posterior inference |
