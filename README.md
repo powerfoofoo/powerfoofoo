@@ -36,6 +36,7 @@ I'm a Data Science graduate from Xiamen University Malaysia, interested in turni
 | [C++ OpenGL Computer Graphics](https://github.com/powerfoofoo/cpp-opengl-computer-graphics) | Three graphics programs covering procedural modelling, animation, lighting, textures and camera controls |
 | Global CO₂ emissions analysis | Exploratory analysis, hypothesis testing and ARIMA forecasting |
 | [Hotel Booking Cancellation Prediction](https://github.com/powerfoofoo/hotel-booking-cancellation) | Random forest and gradient boosting |
+| [Salary and Work Experience — Linear Regression in R](https://github.com/powerfoofoo/salary-experience-regression-r) | Simple linear regression, held-out evaluation, and confidence and prediction intervals documented in LaTeX |
 | Bayesian statistical analysis | Bayesian regression and posterior inference |
 
 ## Beyond the code
